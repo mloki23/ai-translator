@@ -1,8 +1,6 @@
 # AI Translator
 
-> A $997-tier AI consulting engagement as a SKILL.md-compatible agent skill.
-> Audits a small business's workflows, researches industry-specific tools,
-> scores every opportunity by ROI, and delivers a concrete AI Implementation Playbook.
+**An agent skill that delivers a $997-tier AI consulting engagement for free.** Audits a small business's workflows, researches industry-specific tools, scores every opportunity by ROI, and delivers a concrete AI Implementation Playbook — the kind consultants charge thousands for.
 
 **Author:** mloki23
 **Version:** 1.0.0
